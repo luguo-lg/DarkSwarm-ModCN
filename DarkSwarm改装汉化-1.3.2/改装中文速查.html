@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'"><title>DarkSwarm · 改装中文速查</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c131c;color:#f3f5f7;font-family:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;line-height:1.55}
+main{margin:auto;max-width:1080px;padding:36px 24px 52px}
+header{display:flex;align-items:center;justify-content:space-between;gap:1em;border-bottom:1px solid #364454;padding-bottom:16px}
+h1,h2,p{margin:0}h1{font-size:clamp(20px,3vw,30px);letter-spacing:1px}h2{display:none}
+header small,footer{color:#99acbf;font-size:13px}header small{white-space:nowrap}
+h1 i{display:block;color:#ffbf50;font:700 13px/1.8 system-ui;letter-spacing:3px}
+.intro{font-size:15px;color:#c5d0df;margin:18px 0 22px}
+input{position:absolute;width:1px;height:1px;opacity:0}
+label{display:inline-block;color:#c5d0df;cursor:pointer;font-size:16px;padding:9px 24px;font-weight:700;border:1px solid #435568;margin-right:6px;border-radius:4px}
+input:focus-visible+label{outline:3px solid #fff;outline-offset:3px}
+input:checked+label{color:#121921;background:#fabe51;border-color:#fabe51}
+section{margin-top:18px;display:none}
+#all:checked~.wall,#lmg:checked~.wlmg,#sg:checked~.wsg,#esg:checked~.wesg,#inc:checked~.winc,#melee:checked~.wmelee{display:block}
+.row{display:grid;grid-template-columns:74px repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}
+.lv,article{background:#14202d;border:1px solid #2d3e50;border-radius:5px}
+.lv{display:flex;flex-direction:column;justify-content:center;align-items:center;color:#ffbf50;background:#1a2634}
+.lv b{font:600 27px/1.4 system-ui}.lv small{font-size:12px;letter-spacing:2px;color:#a6b8cd}
+article{padding:15px 18px;display:flex;flex-direction:column}
+article strong{display:block;font-size:19px}
+article small{display:block;font-size:14px;color:#9fbcd5}
+article p{margin:9px 0 13px;font-size:16px}
+em{font:700 1.07em system-ui;color:#ffca70;white-space:nowrap}
+details{font-size:13px;color:#a4b8cb;margin-top:auto}summary{cursor:pointer;width:fit-content}summary:hover{color:white}
+details span{display:block;color:#d5e3ef;font-size:14px;margin-top:7px}
+aside{margin:22px 0;padding:12px 18px;border-left:3px solid #fabe51;background:#151f29;color:#dae3ec;font-size:14px}
+footer{padding-top:12px}
+@media(max-width:720px){main{padding:20px 13px}header{flex-wrap:wrap;gap:4px}.intro{font-size:14px}label{padding:8px 13px}
+.row{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-bottom:18px}
+.lv{grid-column:1 / -1;display:block;padding:2px 8px;background:transparent;border:none}.lv b{font-size:17px;margin-left:6px}
+article{padding:10px 7px}article strong{font-size:16px}article small{font-size:12px;line-height:1.3;overflow-wrap:anywhere;min-height:32px}
+article p{font-size:14px}details,details span{font-size:12px;overflow-wrap:anywhere}}
+@media print{body{color:#111;background:white}main{padding:0}input,label,details,.intro,aside,header small{display:none}
+section,h2{display:block!important}.wmelee{break-before:auto}section:not(.wall){break-before:page}.index article,.row{break-inside:avoid}.lv,article{background:white;color:#111}em,article small,footer,.lv small,h1 i{color:#33485a}}
+label{margin-bottom:7px;padding:8px 16px}
+.index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.index article{border-top:2px solid #3c546c}.index small{color:#b4cee3;margin-bottom:3px}
+.index strong{color:#f3f5f7}.index article div{display:flex;flex-direction:column-reverse}
+@media(max-width:850px){.index{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){label{padding:7px 11px;font-size:14px}.index article{padding:12px}.index small{min-height:0;font-size:14px}}
+@media(max-width:500px){.index{grid-template-columns:1fr}.index article div{flex-direction:row;align-items:baseline;justify-content:space-between;gap:6px}.index article small{text-align:right}.index article p{margin:4px 0 7px}}
+@media print{.index strong,.index small{color:#1c2735}.index article{padding:10px}article p{margin:5px 0}}
+</style></head>
+<body><main><header><h1><i>DARKSWARM</i>改装中文速查</h1><small>简体中文 1.3.2 · 27320687</small></header>
+<p class="intro">全部改装按英文名排列，可按 Ctrl + F 查找。选对应页面可按游戏里的等级和位置对照，点「英文原文」核对说明。</p>
+
+<input id="all" type="radio" name="gun" checked><label for="all">全部 33 项</label>
+<input id="lmg" type="radio" name="gun"><label for="lmg">LMG-5</label>
+<input id="sg" type="radio" name="gun"><label for="sg">SG-13</label>
+<input id="esg" type="radio" name="gun"><label for="esg">ESG-12</label>
+<input id="inc" type="radio" name="gun"><label for="inc">INC-800</label>
+<input id="melee" type="radio" name="gun"><label for="melee">近战</label>
+<section class="wall"><h2>全部 33 项</h2>
+<div class="index">
+<article><div><strong>酸蚀弹</strong><small lang="en">Acid Bullets</small></div><p>换用酸蚀弹，造成酸蚀伤害。</p><details><summary>英文原文</summary><span lang="en">Equips bullets that deal acid damage.</span></details></article>
+<article><div><strong>穿甲弹</strong><small lang="en">Armor Piercing Bullets</small></div><p>换用穿甲弹，可击穿护甲。</p><details><summary>英文原文</summary><span lang="en">Equips AP bullets that tear through armor.</span></details></article>
+<article><div><strong>自动射击</strong><small lang="en">Automater</small></div><p>射击模式变为全自动。</p><details><summary>英文原文</summary><span lang="en">Changes fire mode to automatic.</span></details></article>
+<article><div><strong>大号弹头</strong><small lang="en">Bigger Bullets</small></div><p>伤害提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases damage by 25%.</span></details></article>
+<article><div><strong>额外弹丸</strong><small lang="en">Bigger Shells</small></div><p>每发弹丸数增加 <em>2</em> 颗。</p><details><summary>英文原文</summary><span lang="en">Increases amount of pellets per shot by 2.</span></details></article>
+<article><div><strong>灼烧强化</strong><small lang="en">Burn Through</small></div><p>灼烧效果延长 <em>1</em> 秒。</p><details><summary>英文原文</summary><span lang="en">Adds 1 second of burn effect.</span></details></article>
+<article><div><strong>蹲姿稳定</strong><small lang="en">Controlled Movement</small></div><p>蹲下时，减少扩散的效果增强 <em>50%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases crouched spread reduction by 50%.</span></details></article>
+<article><div><strong>冰冻弹</strong><small lang="en">Cryo Bullets</small></div><p>换用冰冻弹，造成冰冻伤害。</p><details><summary>英文原文</summary><span lang="en">Equips bullets that deal cryo damage.</span></details></article>
+<article><div><strong>额外备弹</strong><small lang="en">Deep Pockets</small></div><p>备弹容量提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reserve ammunition capacity by 25%.</span></details></article>
+<article><div><strong>强效冰霜</strong><small lang="en">Devastating Frost</small></div><p>冰冻量提高 <em>50%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases freeze amount by 50%.</span></details></article>
+<article><div><strong>效果延长</strong><small lang="en">Effect Extender</small></div><p>效果持续时间延长 <em>35%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases effect duration by 35%.</span></details></article>
+<article><div><strong>电击弹</strong><small lang="en">Electric Bullets</small></div><p>换用电击弹，造成电击伤害。</p><details><summary>英文原文</summary><span lang="en">Equips bullets that deal electric damage.</span></details></article>
+<article><div><strong>电击叠层</strong><small lang="en">Electric Stacker</small></div><p>电击效果增加 <em>1</em> 层。</p><details><summary>英文原文</summary><span lang="en">Increases electricity stack by 1.</span></details></article>
+<article><div><strong>快手</strong><small lang="en">Fast Hands</small></div><p>换弹速度提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reload speed by 25%.</span></details></article>
+<article><div><strong>快速飞行</strong><small lang="en">Fast Travel</small></div><p>弹丸飞行速度提高 <em>50%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases projectile speed by 50%.</span></details></article>
+<article><div><strong>迅捷连击</strong><small lang="en">Flurry</small></div><p>轻击速度提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases light attack speed by 25%.</span></details></article>
+<article><div><strong>急速积冻</strong><small lang="en">Freezing Frenzy</small></div><p>冰冻积累量增加 <em>1</em>。</p><details><summary>英文原文</summary><span lang="en">Adds 1 build up of freeze effect.</span></details></article>
+<article><div><strong>全被甲弹</strong><small lang="en">Full Metal Jacket</small></div><p>换用全被甲弹，造成更高的穿透伤害。</p><details><summary>英文原文</summary><span lang="en">Equip FMJ bullets, that do more pierce damage.</span></details></article>
+<article><div><strong>毒气弹</strong><small lang="en">Gas Bullets</small></div><p>换用毒气弹，造成毒气伤害。</p><details><summary>英文原文</summary><span lang="en">Equips bullets that deal gas damage.</span></details></article>
+<article><div><strong>强力轻击</strong><small lang="en">Hard Hitter</small></div><p>轻击伤害提高 <em>20%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases light attack damage by 20%.</span></details></article>
+<article><div><strong>高爆弹</strong><small lang="en">High Explosive Bullets</small></div><p>换用高爆弹，造成少量爆炸伤害。</p><details><summary>英文原文</summary><span lang="en">Equips HE bullets, that deal a very small blast damage.</span></details></article>
+<article><div><strong>燃烧弹</strong><small lang="en">Incendiary Bullets</small></div><p>换用燃烧弹，造成灼烧伤害。</p><details><summary>英文原文</summary><span lang="en">Equips bullets that deal burn damage.</span></details></article>
+<article><div><strong>操控强化</strong><small lang="en">Lockdown</small></div><p>操控性提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases control by 25%.</span></details></article>
+<article><div><strong>射程强化</strong><small lang="en">Longshot</small></div><p>射程提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases range by 25%.</span></details></article>
+<article><div><strong>马达强化</strong><small lang="en">Motor Enhancement</small></div><p>蓄力速度提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases the charge up speed by 25%.</span></details></article>
+<article><div><strong>移动控枪</strong><small lang="en">Move with Control</small></div><p>不稳定状态下，扩散角度减小 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Decreases unstable spread angle by 25%.</span></details></article>
+<article><div><strong>快速蓄力</strong><small lang="en">Quick Wind-Up</small></div><p>重击蓄力时间缩短 <em>30%</em>。</p><details><summary>英文原文</summary><span lang="en">Decreases heavy attack charge time by 30%.</span></details></article>
+<article><div><strong>快速射击</strong><small lang="en">Rapid Fire</small></div><p>射速提高 <em>35%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases rate of fire by 35%.</span></details></article>
+<article><div><strong>换弹辅助</strong><small lang="en">Reload Assist</small></div><p>快速换弹的判定时间延长 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases the quick reload window by 25%.</span></details></article>
+<article><div><strong>稳定器</strong><small lang="en">Stabilizer</small></div><p>后坐力降低 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Decreases recoil by 25%.</span></details></article>
+<article><div><strong>感电增伤</strong><small lang="en">Static Damager</small></div><p>对受电击影响的敌人造成的伤害提高 <em>20%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases damage by 20% to enemies affected by electricity.</span></details></article>
+<article><div><strong>弹匣扩容</strong><small lang="en">Stuffed Magazine</small></div><p>弹匣容量提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases magazine ammunition capacity by 25%.</span></details></article>
+<article><div><strong>持续控枪</strong><small lang="en">Sustained Control</small></div><p>持续开火时，最大扩散降低 <em>40%</em>。</p><details><summary>英文原文</summary><span lang="en">Decreases max spread by 40% during sustained fire.</span></details></article>
+</div>
+</section>
+<section class="wlmg"><h2>LMG-5</h2>
+<div class="row"><div class="lv"><small>等级</small><b>5</b></div>
+<article><div><strong>持续控枪</strong><small lang="en">Sustained Control</small></div><p>持续开火时，最大扩散降低 <em>40%</em>。</p><details><summary>英文原文</summary><span lang="en">Decreases max spread by 40% during sustained fire.</span></details></article>
+<article><div><strong>蹲姿稳定</strong><small lang="en">Controlled Movement</small></div><p>蹲下时，减少扩散的效果增强 <em>50%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases crouched spread reduction by 50%.</span></details></article>
+<article><div><strong>操控强化</strong><small lang="en">Lockdown</small></div><p>操控性提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases control by 25%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>10</b></div>
+<article><div><strong>快手</strong><small lang="en">Fast Hands</small></div><p>换弹速度提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reload speed by 25%.</span></details></article>
+<article><div><strong>弹匣扩容</strong><small lang="en">Stuffed Magazine</small></div><p>弹匣容量提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases magazine ammunition capacity by 25%.</span></details></article>
+<article><div><strong>额外备弹</strong><small lang="en">Deep Pockets</small></div><p>备弹容量提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reserve ammunition capacity by 25%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>15</b></div>
+<article><div><strong>大号弹头</strong><small lang="en">Bigger Bullets</small></div><p>伤害提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases damage by 25%.</span></details></article>
+<article><div><strong>快速射击</strong><small lang="en">Rapid Fire</small></div><p>射速提高 <em>35%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases rate of fire by 35%.</span></details></article>
+<article><div><strong>感电增伤</strong><small lang="en">Static Damager</small></div><p>对受电击影响的敌人造成的伤害提高 <em>20%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases damage by 20% to enemies affected by electricity.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>20</b></div>
+<article><div><strong>穿甲弹</strong><small lang="en">Armor Piercing Bullets</small></div><p>换用穿甲弹，可击穿护甲。</p><details><summary>英文原文</summary><span lang="en">Equips AP bullets that tear through armor.</span></details></article>
+<article><div><strong>高爆弹</strong><small lang="en">High Explosive Bullets</small></div><p>换用高爆弹，造成少量爆炸伤害。</p><details><summary>英文原文</summary><span lang="en">Equips HE bullets, that deal a very small blast damage.</span></details></article>
+<article><div><strong>电击弹</strong><small lang="en">Electric Bullets</small></div><p>换用电击弹，造成电击伤害。</p><details><summary>英文原文</summary><span lang="en">Equips bullets that deal electric damage.</span></details></article>
+</div>
+</section>
+<section class="wsg"><h2>SG-13</h2>
+<div class="row"><div class="lv"><small>等级</small><b>5</b></div>
+<article><div><strong>射程强化</strong><small lang="en">Longshot</small></div><p>射程提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases range by 25%.</span></details></article>
+<article><div><strong>稳定器</strong><small lang="en">Stabilizer</small></div><p>后坐力降低 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Decreases recoil by 25%.</span></details></article>
+<article><div><strong>操控强化</strong><small lang="en">Lockdown</small></div><p>操控性提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases control by 25%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>10</b></div>
+<article><div><strong>快手</strong><small lang="en">Fast Hands</small></div><p>换弹速度提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reload speed by 25%.</span></details></article>
+<article><div><strong>换弹辅助</strong><small lang="en">Reload Assist</small></div><p>快速换弹的判定时间延长 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases the quick reload window by 25%.</span></details></article>
+<article><div><strong>额外备弹</strong><small lang="en">Deep Pockets</small></div><p>备弹容量提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reserve ammunition capacity by 25%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>15</b></div>
+<article><div><strong>大号弹头</strong><small lang="en">Bigger Bullets</small></div><p>伤害提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases damage by 25%.</span></details></article>
+<article><div><strong>额外弹丸</strong><small lang="en">Bigger Shells</small></div><p>每发弹丸数增加 <em>2</em> 颗。</p><details><summary>英文原文</summary><span lang="en">Increases amount of pellets per shot by 2.</span></details></article>
+<article><div><strong>快速射击</strong><small lang="en">Rapid Fire</small></div><p>射速提高 <em>35%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases rate of fire by 35%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>20</b></div>
+<article><div><strong>全被甲弹</strong><small lang="en">Full Metal Jacket</small></div><p>换用全被甲弹，造成更高的穿透伤害。</p><details><summary>英文原文</summary><span lang="en">Equip FMJ bullets, that do more pierce damage.</span></details></article>
+<article><div><strong>燃烧弹</strong><small lang="en">Incendiary Bullets</small></div><p>换用燃烧弹，造成灼烧伤害。</p><details><summary>英文原文</summary><span lang="en">Equips bullets that deal burn damage.</span></details></article>
+<article><div><strong>电击弹</strong><small lang="en">Electric Bullets</small></div><p>换用电击弹，造成电击伤害。</p><details><summary>英文原文</summary><span lang="en">Equips bullets that deal electric damage.</span></details></article>
+</div>
+</section>
+<section class="wesg"><h2>ESG-12</h2>
+<div class="row"><div class="lv"><small>等级</small><b>5</b></div>
+<article><div><strong>射程强化</strong><small lang="en">Longshot</small></div><p>射程提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases range by 25%.</span></details></article>
+<article><div><strong>稳定器</strong><small lang="en">Stabilizer</small></div><p>后坐力降低 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Decreases recoil by 25%.</span></details></article>
+<article><div><strong>操控强化</strong><small lang="en">Lockdown</small></div><p>操控性提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases control by 25%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>10</b></div>
+<article><div><strong>快手</strong><small lang="en">Fast Hands</small></div><p>换弹速度提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reload speed by 25%.</span></details></article>
+<article><div><strong>弹匣扩容</strong><small lang="en">Stuffed Magazine</small></div><p>弹匣容量提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases magazine ammunition capacity by 25%.</span></details></article>
+<article><div><strong>额外备弹</strong><small lang="en">Deep Pockets</small></div><p>备弹容量提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reserve ammunition capacity by 25%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>15</b></div>
+<article><div><strong>大号弹头</strong><small lang="en">Bigger Bullets</small></div><p>伤害提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases damage by 25%.</span></details></article>
+<article><div><strong>额外弹丸</strong><small lang="en">Bigger Shells</small></div><p>每发弹丸数增加 <em>2</em> 颗。</p><details><summary>英文原文</summary><span lang="en">Increases amount of pellets per shot by 2.</span></details></article>
+<article><div><strong>快速射击</strong><small lang="en">Rapid Fire</small></div><p>射速提高 <em>35%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases rate of fire by 35%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>20</b></div>
+<article><div><strong>电击叠层</strong><small lang="en">Electric Stacker</small></div><p>电击效果增加 <em>1</em> 层。</p><details><summary>英文原文</summary><span lang="en">Increases electricity stack by 1.</span></details></article>
+<article><div><strong>感电增伤</strong><small lang="en">Static Damager</small></div><p>对受电击影响的敌人造成的伤害提高 <em>20%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases damage by 20% to enemies affected by electricity.</span></details></article>
+<article><div><strong>效果延长</strong><small lang="en">Effect Extender</small></div><p>效果持续时间延长 <em>35%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases effect duration by 35%.</span></details></article>
+</div>
+</section>
+<section class="winc"><h2>INC-800</h2>
+<div class="row"><div class="lv"><small>等级</small><b>5</b></div>
+<article><div><strong>射程强化</strong><small lang="en">Longshot</small></div><p>射程提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases range by 25%.</span></details></article>
+<article><div><strong>快速飞行</strong><small lang="en">Fast Travel</small></div><p>弹丸飞行速度提高 <em>50%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases projectile speed by 50%.</span></details></article>
+<article><div><strong>移动控枪</strong><small lang="en">Move with Control</small></div><p>不稳定状态下，扩散角度减小 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Decreases unstable spread angle by 25%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>10</b></div>
+<article><div><strong>快手</strong><small lang="en">Fast Hands</small></div><p>换弹速度提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reload speed by 25%.</span></details></article>
+<article><div><strong>弹匣扩容</strong><small lang="en">Stuffed Magazine</small></div><p>弹匣容量提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases magazine ammunition capacity by 25%.</span></details></article>
+<article><div><strong>额外备弹</strong><small lang="en">Deep Pockets</small></div><p>备弹容量提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases reserve ammunition capacity by 25%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>15</b></div>
+<article><div><strong>灼烧强化</strong><small lang="en">Burn Through</small></div><p>灼烧效果延长 <em>1</em> 秒。</p><details><summary>英文原文</summary><span lang="en">Adds 1 second of burn effect.</span></details></article>
+<article><div><strong>效果延长</strong><small lang="en">Effect Extender</small></div><p>效果持续时间延长 <em>35%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases effect duration by 35%.</span></details></article>
+<article><div><strong>大号弹头</strong><small lang="en">Bigger Bullets</small></div><p>伤害提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases damage by 25%.</span></details></article>
+</div>
+<div class="row"><div class="lv"><small>等级</small><b>20</b></div>
+<article><div><strong>快速射击</strong><small lang="en">Rapid Fire</small></div><p>射速提高 <em>35%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases rate of fire by 35%.</span></details></article>
+<article><div><strong>换弹辅助</strong><small lang="en">Reload Assist</small></div><p>快速换弹的判定时间延长 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases the quick reload window by 25%.</span></details></article>
+<article><div><strong>蹲姿稳定</strong><small lang="en">Controlled Movement</small></div><p>蹲下时，减少扩散的效果增强 <em>50%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases crouched spread reduction by 50%.</span></details></article>
+</div>
+</section>
+<section class="wmelee"><h2>近战</h2>
+<div class="row"><div class="lv"><small>等级</small><b>5</b></div>
+<article><div><strong>强力轻击</strong><small lang="en">Hard Hitter</small></div><p>轻击伤害提高 <em>20%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases light attack damage by 20%.</span></details></article>
+<article><div><strong>快速蓄力</strong><small lang="en">Quick Wind-Up</small></div><p>重击蓄力时间缩短 <em>30%</em>。</p><details><summary>英文原文</summary><span lang="en">Decreases heavy attack charge time by 30%.</span></details></article>
+<article><div><strong>迅捷连击</strong><small lang="en">Flurry</small></div><p>轻击速度提高 <em>25%</em>。</p><details><summary>英文原文</summary><span lang="en">Increases light attack speed by 25%.</span></details></article>
+</div>
+</section>
+<aside>「灼烧强化」固定增加 1 秒灼烧时间。「效果延长」按比例延长 35%。「快速飞行」影响弹丸飞行速度，「快速射击」影响射速。</aside>
+<footer>DarkSwarm 封闭测试版 · 非官方简体中文译文 · 2026-12-13<br>同名改装可能出现在不同位置。表中数值来自本版已见的英文说明，更新后以游戏实际显示为准。</footer>
+</main></body></html>
